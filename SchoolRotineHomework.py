@@ -13,5 +13,3 @@ button = Button(text="Check Routine")
 button.pack()
 button.bind("<Button-1>", handle_click)
 window.mainloop()
-
-
